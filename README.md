@@ -2,15 +2,15 @@
 
 ## Overview
 
+I built this machine ordering application using Microsoft Power Apps, Dataverse, Excel and Power Automate.
+
+The app allows users to browse different coffee machines, compare specifications and prices, and submit purchase requests for approval. It brings product selection and order management into one application, with an automated approval process to handle requests.
+
 <img width="3816" height="1719" alt="image" src="https://github.com/user-attachments/assets/83794680-4a3e-40fe-acee-8c6357a4ccd3" />
 
 <img width="3570" height="1647" alt="image" src="https://github.com/user-attachments/assets/64266d95-fba2-4736-a249-6a673f791ef7" />
 
 <img width="3699" height="1746" alt="image" src="https://github.com/user-attachments/assets/9c1bdf6f-b8be-46a1-a5c7-2219a107e446" />
-
-I built this machine ordering application using Microsoft Power Apps, Dataverse, Excel and Power Automate.
-
-The app allows users to browse different coffee machines, compare specifications and prices, and submit purchase requests for approval. It brings product selection and order management into one application, with an automated approval process to handle requests.
 
 ## Technologies Used
 
@@ -74,22 +74,28 @@ Each path includes:
 
 The workflow has been configured and published.
 
-## Screenshots
+<img width="2718" height="1821" alt="image" src="https://github.com/user-attachments/assets/1759fc50-6ae2-420d-81e4-c3372ec69116" />
 
-The screenshots included in this repository show the application's main features and technical components:
+## Business Process Flow
 
-- Machine catalogue and category selection
-- Machine comparison and order form
-- Order confirmation
-- Excel product tables
-- Dataverse order table
-- Power Automate approval workflow
+I also created a Dataverse Business Process Flow to structure the machine procurement process.
 
-## Project Status
+The process covers five key steps:
 
-The Canvas App and its approval workflow have been developed, with the workflow published in Power Automate.
+<img width="3006" height="1728" alt="image" src="https://github.com/user-attachments/assets/15a5baba-716f-4e10-909d-806ad38bcb8b" />
 
-This repository focuses on showcasing the application's functionality, data integration and automation through screenshots and documentation.
+- **Machine Requested:** Captures the initial purchase request.
+- **Check Price:** Evaluates the machine price to determine the next stage.
+- **Capital Approval:** Handles requests requiring additional approval.
+- **Place Order:** Moves the request into the ordering stage.
+- **Receive Machine:** Tracks the final stage of the procurement process.
+
+The process includes conditional branching based on machine pricing, allowing requests to follow different approval paths.
+
+
+## Summary
+
+The Machine Ordering Canvas App was developed using Microsoft Power Apps, integrating Excel and Dataverse for data management, with Power Automate handling approval workflows and notifications through Outlook and Microsoft Teams.
 
 ---
 
