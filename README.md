@@ -1,4 +1,4 @@
-# Machine Ordering App With Canvas App| Power Plaform
+# Machine Ordering App | Microsoft Power Platform
 
 ## Overview
 
